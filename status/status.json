@@ -1,11 +1,11 @@
 {
-  "last_run_utc": "2026-12-15T15:25:11Z",
+  "last_run_utc": "2026-12-16T09:30:34Z",
   "tests_passed": 21,
   "tests_total": 21,
   "models_succeeded": 5,
   "models_total": 5,
   "row_counts": {
     "gold_market_daily": 7924,
-    "gold_macro_wide": 2037
+    "gold_macro_wide": 2038
   }
 }
